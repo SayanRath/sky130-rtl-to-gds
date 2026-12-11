@@ -1,0 +1,6 @@
+# Ignore LibreLane heavy intermediate runs & simulation outputs
+**/runs/
+*.vcd
+*.vvp
+*.log
+.teros*
